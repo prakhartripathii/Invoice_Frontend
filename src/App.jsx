@@ -6,6 +6,7 @@ import AppLayout from './components/layout/AppLayout.jsx';
 import ProtectedRoute from './components/common/ProtectedRoute.jsx';
 import Login from './pages/Login.jsx';
 import Dashboard from './pages/Dashboard.jsx';
+import UploadInvoices from './pages/UploadInvoices.jsx';
 import InvoiceList from './pages/InvoiceList.jsx';
 import InvoiceDetail from './pages/InvoiceDetail.jsx';
 import ReviewQueue from './pages/ReviewQueue.jsx';
@@ -43,6 +44,7 @@ export default function App() {
       >
         <Route path="/" element={<Navigate to="/dashboard" replace />} />
         <Route path="/dashboard" element={<Dashboard />} />
+        <Route path="/upload" element={<UploadInvoices />} />
         <Route path="/invoices" element={<InvoiceList />} />
         <Route path="/invoices/:id" element={<InvoiceDetail />} />
         <Route path="/review" element={<ReviewQueue />} />

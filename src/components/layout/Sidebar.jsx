@@ -2,7 +2,8 @@ import { NavLink } from 'react-router-dom';
 
 const NAV = [
   { to: '/dashboard', label: 'Dashboard', icon: '◧' },
-  { to: '/invoices', label: 'Invoices', icon: '▤' },
+  { to: '/upload', label: 'Upload Invoices', icon: '⇪' },
+  { to: '/invoices', label: 'View Invoices', icon: '▤' },
   { to: '/review', label: 'Review Queue', icon: '◉' },
 ];
 
